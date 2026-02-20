@@ -1,0 +1,1176 @@
+[
+  {
+    "id": "1",
+    "name": "Admin User",
+    "email": "admin@lms.com",
+    "password": "$2a$10$E.RQDdPGMDbX/QGc/ch8TepnzAgU2krozhhsWiixOUI4dL0YV1rFy",
+    "role": "admin",
+    "bankDetails": {
+      "accountNumber": "ADMIN001",
+      "secretKey": "admin-secret",
+      "balance": 100664.89999999982
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-04T17:09:37.091Z"
+  },
+  {
+    "id": "2",
+    "name": "John Instructor",
+    "email": "john@instructor.com",
+    "password": "$2a$10$E.RQDdPGMDbX/QGc/ch8TepnzAgU2krozhhsWiixOUI4dL0YV1rFy",
+    "role": "instructor",
+    "bankDetails": {
+      "accountNumber": "INST001",
+      "secretKey": "john-secret",
+      "balance": 5410.4
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-04T17:09:37.092Z"
+  },
+  {
+    "id": "3",
+    "name": "Jane Learner",
+    "email": "jane@learner.com",
+    "password": "$2a$10$E.RQDdPGMDbX/QGc/ch8TepnzAgU2krozhhsWiixOUI4dL0YV1rFy",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "maishaproni@gmail.com",
+      "secretKey": "pass",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-04T17:09:37.092Z"
+  },
+  {
+    "id": "1764868633503",
+    "name": "Maisha",
+    "email": "maishaproni@gmail.com",
+    "password": "pass",
+    "role": "instructor",
+    "bankDetails": {
+      "accountNumber": "",
+      "secretKey": "",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-04T17:17:13.504Z"
+  },
+  {
+    "id": "18a16485-b0f3-4a20-bad9-d15fe004208a",
+    "name": "Maisha",
+    "email": "maisha@gmail.com",
+    "password": "$2a$10$vUJEmN3BnzxGjxJ.klO5w.PkyP6LMQSVceYfn0EtBCYM.Q2dKzJ22",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "123456",
+      "secretKey": "1234",
+      "balance": 9522
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-04T17:20:25.719Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-04T17:23:00.095Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-04T17:32:50.534Z"
+      },
+      {
+        "courseId": "course_1765024702193_ih7w8madk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-06T12:58:17.617Z"
+      }
+    ],
+    "createdAt": "2025-12-04T17:19:16.936Z"
+  },
+  {
+    "id": "affdda8b-79d2-4abb-8300-d5b1e95adc86",
+    "name": "Ahmed Jubayer",
+    "email": "ahmed@gmail.com",
+    "password": "$2a$10$uh6V1MksaeezKUsU40DQM.pUbD2OpaSQ/NP8RVyMAU4g0rs5.aqDy",
+    "role": "instructor",
+    "bankDetails": {
+      "accountNumber": "11111111",
+      "secretKey": "1111",
+      "balance": 10315
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-04T17:24:48.170Z"
+  },
+  {
+    "id": "10dc82a7-3405-4f6e-a82a-2d58643b956e",
+    "name": "Anika",
+    "email": "anika@gmail.com",
+    "password": "$2a$10$st.XOhy97R/837eaoGnQJO0VXfx6ErKjJcO2JZ/hg6xkIA7e7G0Jm",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "",
+      "secretKey": "",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T08:26:17.155Z"
+  },
+  {
+    "id": "04e5432b-be1d-41a6-bb09-20d8e38d7559",
+    "name": "mina",
+    "email": "mina@gmail.com",
+    "password": "$2a$10$RWM1jRDJQ0WuWX/.E.9HXe.p3I65Ftro0za1jWElE7UweQ2M/PTc2",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "",
+      "secretKey": "",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T08:28:59.923Z"
+  },
+  {
+    "id": "0ca73264-ae14-4d85-9dcf-c070fb975bf2",
+    "name": "mina2",
+    "email": "mina2@gmail.com",
+    "password": "$2a$10$Eif/Io8glg3xunPbJxk5B.m./U6jkUqwH4b8jTzOlqiYzSyBqiRcO",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "",
+      "secretKey": "",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T08:39:46.803Z"
+  },
+  {
+    "id": "d33ef052-ff2c-4a88-966a-c6f684bffb2a",
+    "name": "gasf",
+    "email": "e@gmail.com",
+    "password": "$2a$10$ZjPKZe/j8jvEPmO4pQT0i.lPzoX3bA9f1W7fBb0aIr.mImH3a3KYK",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "",
+      "secretKey": "",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T08:49:23.817Z"
+  },
+  {
+    "id": "f108b506-9dd5-452f-8ccf-1d24e6625e6b",
+    "name": "me",
+    "email": "me@gmail.com",
+    "password": "$2a$10$AGj3IeDh3KdPMTJCJ1f2a.46bPzbZCaDwXK/ZY5kQSv82RTzHBCoO",
+    "role": "learner",
+    "bankDetails": {
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T09:00:09.514Z"
+  },
+  {
+    "id": "04ca2cdf-9cd7-4b8b-bdef-2c49b629f971",
+    "name": "m2",
+    "email": "m2@gmail.com",
+    "password": "$2a$10$0P4l2D.s/bSEIK1FMJ5s8.bzVDygwbuTRUG22tzj1/cbIfVEe.YKK",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "77777777",
+      "secretKey": "pass",
+      "balance": 9672
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-06T09:06:36.522Z"
+      },
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-06T09:08:00.785Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-06T09:58:26.502Z"
+      }
+    ],
+    "createdAt": "2025-12-06T09:06:25.561Z"
+  },
+  {
+    "id": "b8fcb223-0e27-4f35-b054-9d09b26c3f6f",
+    "name": "sm",
+    "email": "sm@gmail.com",
+    "password": "$2a$10$p5.oxBfJIftdbwQbEDTDweMOu.afEg1sKl1giWdG34RoMpDfEsOeG",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "99999999",
+      "secretKey": "9999",
+      "balance": 9672
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-06T10:31:25.281Z",
+        "completedAt": "2025-12-29T08:55:25.140Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-29T06:40:20.738Z",
+        "completedAt": "2025-12-29T08:24:03.771Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-29T06:54:52.091Z"
+      }
+    ],
+    "createdAt": "2025-12-06T10:31:10.361Z",
+    "certificates": [
+      {
+        "id": "d8ee829e-15d4-4da6-b618-363bc94faee9",
+        "userId": "b8fcb223-0e27-4f35-b054-9d09b26c3f6f",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2025-12-29T08:24:03.761Z",
+        "downloadUrl": "/certificates/CERT-1766996643757-QQYZ6TBTD.png"
+      },
+      {
+        "id": "b0d0c7ba-34bd-4fda-9365-6f8e658d1d81",
+        "userId": "b8fcb223-0e27-4f35-b054-9d09b26c3f6f",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2025-12-29T08:55:25.130Z",
+        "downloadUrl": "/certificates/CERT-1766998525126-5FJGO9LJ0.png"
+      }
+    ]
+  },
+  {
+    "id": "8663b8a6-e49c-48de-9328-dbc1bf8d4747",
+    "name": "dd",
+    "email": "dd@gmail.com",
+    "password": "$2a$10$pNNEEZt1wtPtWoiT8.gEyuf4Bsj.gWkOKwst8FUGEjeA6eXFynwfy",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "10000000",
+      "secretKey": "1000",
+      "balance": 9901
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-06T10:38:59.284Z"
+      }
+    ],
+    "createdAt": "2025-12-06T10:38:44.394Z"
+  },
+  {
+    "id": "cf3bdf52-e4c2-4508-8ec9-65f141ecbb62",
+    "name": "mai",
+    "email": "mai@gmail.com",
+    "password": "$2a$10$zJigVo4znKlQdsWXlA82tejpXrJUowxwjVt8ILuoLRzmv0/HXOTtW",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "20000000",
+      "secretKey": "2000",
+      "balance": 9901
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-06T10:59:30.085Z"
+      }
+    ],
+    "createdAt": "2025-12-06T10:58:42.882Z"
+  },
+  {
+    "id": "a90728b3-fed8-4c84-a913-9fc1461818e9",
+    "name": "www",
+    "email": "www@gmail.com",
+    "password": "$2a$10$uNEpCf1ba4WNi/uzQrPmueuqwiW1PCFQb.WuCYnmfS56nGCK4PA7q",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "30000000",
+      "secretKey": "3000",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T11:14:33.167Z"
+  },
+  {
+    "id": "922c0c4d-952f-4a84-b212-9e1b116a9d9c",
+    "name": "fff",
+    "email": "fff@gmail.com",
+    "password": "$2a$10$/qGoieUIbIgb13T4YzhZTeWb56aTEYZtyTTDfq8wgwR5r9/q/g85a",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "40000000",
+      "secretKey": "4000",
+      "balance": 9871
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-06T11:21:27.668Z"
+      }
+    ],
+    "createdAt": "2025-12-06T11:20:44.434Z"
+  },
+  {
+    "id": "5b90ef25-33f1-4adc-84e1-112abd0fbdb6",
+    "name": "ami",
+    "email": "ami@gmail.com",
+    "password": "$2a$10$bQ9eQZ0d/mTxjZ35tOz2fuxIB/tpvL3kf0iG5/kLImE/odfHYWaga",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "50000000",
+      "secretKey": "5000",
+      "balance": 9871
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-06T11:26:59.349Z"
+      }
+    ],
+    "createdAt": "2025-12-06T11:26:19.029Z"
+  },
+  {
+    "id": "6b42f790-92ec-4d38-aabc-213a0063635b",
+    "name": "ani",
+    "email": "ani@gmail.com",
+    "password": "$2a$10$oRfTgl1kTdKIn1mEPdFhmu7VZfHib0QLWSJiFgP0z1rLFctb3gARS",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "60000000",
+      "secretKey": "6000",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T11:33:49.660Z"
+  },
+  {
+    "id": "2a2a2a29-3932-482c-a8c3-9039617f8c53",
+    "name": "priya",
+    "email": "priya@gmail.com",
+    "password": "$2a$10$ZWxXxyNaMkXbPx2N3JRQ3uRwCAL3D/l8LsFaxsE5qSJ9QdVg35Lte",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "70000000",
+      "secretKey": "7000",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2025-12-06T11:40:18.775Z"
+  },
+  {
+    "id": "c0f40c6e-4d5b-4aa3-9f65-3d2af56f0c89",
+    "name": "min",
+    "email": "min@gmail.com",
+    "password": "$2a$10$cwhn8fUommxjntzt8FTdLOGb/JZBpqaSeSohcqE0OYNNH0QmTcYn6",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "80000000",
+      "secretKey": "80000",
+      "balance": 9901
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-06T11:43:32.973Z"
+      }
+    ],
+    "createdAt": "2025-12-06T11:41:23.362Z"
+  },
+  {
+    "id": "d2f1e356-e1eb-47a5-a58d-eb79736b8165",
+    "name": "mina",
+    "email": "mina3@gmail.com",
+    "password": "$2a$10$engji47gfAluaV7FaiedaOr/OjCFRCwEla/aXT5DLTmoSh364y0EC",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "99999998",
+      "secretKey": "9999",
+      "balance": 9901
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-15T10:10:26.104Z"
+      }
+    ],
+    "createdAt": "2025-12-15T10:10:04.256Z"
+  },
+  {
+    "id": "fbccd263-6669-4318-818c-4c887779e8d5",
+    "name": "mee",
+    "email": "mee@gmail.com",
+    "password": "$2a$10$hJ03zlcgnAodPMPbKSsSRe4UMTmnHjB8TfJqVpTwa1YuRWvGmHxV.",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "22222222",
+      "secretKey": "2222",
+      "balance": 9801
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-15T10:26:11.163Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2025-12-15T10:27:34.186Z"
+      }
+    ],
+    "createdAt": "2025-12-15T10:21:43.171Z"
+  },
+  {
+    "id": "16e577b5-49bb-4208-ac0f-4488033f0894",
+    "name": "anika",
+    "email": "anika12@gmail.com",
+    "password": "$2a$10$LiE/w/iOyInamZn7LK/oRug558GgsAKQ226STZAJCzT145DnTiGs2",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "123456789",
+      "secretKey": "1234",
+      "balance": 9900
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2025-12-29T09:03:33.479Z",
+        "completedAt": "2025-12-29T09:05:03.727Z"
+      }
+    ],
+    "createdAt": "2025-12-29T09:03:19.392Z",
+    "certificates": [
+      {
+        "id": "7235c9d1-547d-4b5a-9c91-39cacd6f6494",
+        "userId": "16e577b5-49bb-4208-ac0f-4488033f0894",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2025-12-29T09:05:03.599Z",
+        "downloadUrl": "/certificates/CERT-1766999103564-6XFD5TLL2.png"
+      }
+    ]
+  },
+  {
+    "id": "af48a8f9-e1b7-49ef-9db2-9477e3bdda9c",
+    "name": "mw",
+    "email": "mw@gmail.com",
+    "password": "$2a$10$GsdDdUABicv0aviOC6TdEeuk7HWHXI3m0r6BKr9oR0fsB0hwfttYe",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678",
+      "secretKey": "1111",
+      "balance": 9672
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T10:30:15.445Z",
+        "completedAt": "2026-01-19T10:30:48.080Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T10:38:43.229Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T10:39:22.949Z",
+        "completedAt": "2026-01-19T10:39:44.027Z"
+      }
+    ],
+    "createdAt": "2026-01-19T10:29:56.420Z",
+    "certificates": [
+      {
+        "id": "7fc28b84-9d85-47db-9deb-37b8934750f1",
+        "userId": "af48a8f9-e1b7-49ef-9db2-9477e3bdda9c",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T10:30:48.072Z",
+        "downloadUrl": "/certificates/CERT-1768818648071-QMZBO16I2.png"
+      },
+      {
+        "id": "2a036869-f84d-4059-8efe-b4f00a7e052b",
+        "userId": "af48a8f9-e1b7-49ef-9db2-9477e3bdda9c",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T10:39:44.024Z",
+        "downloadUrl": "/certificates/CERT-1768819184023-RSJRQFIJL.png"
+      }
+    ]
+  },
+  {
+    "id": "2623c49d-42a8-4887-ad09-6ec232e18d3c",
+    "name": "jh",
+    "email": "jh@gmail.com",
+    "password": "$2a$10$N5IAJ5AIWBQFk/lYc6qAMuUg7n8BZaxnaotHlsdrRxBa9MYHwFP32",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "123456789",
+      "secretKey": "1111",
+      "balance": 9801
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T10:47:44.262Z",
+        "completedAt": "2026-01-19T10:48:44.088Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T10:54:26.397Z",
+        "completedAt": "2026-01-19T10:54:41.014Z"
+      }
+    ],
+    "createdAt": "2026-01-19T10:47:34.013Z",
+    "certificates": [
+      {
+        "id": "ae9de84b-738f-454e-958f-d54898bb0611",
+        "userId": "2623c49d-42a8-4887-ad09-6ec232e18d3c",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T10:48:44.083Z",
+        "downloadUrl": "/certificates/CERT-1768819724083-BGCUBSTWA.png"
+      },
+      {
+        "id": "36c8cf65-555e-4cb9-aaa7-19e7d628f29e",
+        "userId": "2623c49d-42a8-4887-ad09-6ec232e18d3c",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T10:54:41.010Z",
+        "downloadUrl": "/certificates/CERT-1768820081009-FHATOB0N3.png"
+      }
+    ]
+  },
+  {
+    "id": "f4241003-7a43-47ce-8c66-47284f8e0657",
+    "name": "proni",
+    "email": "proni@gmail.com",
+    "password": "$2a$10$3eQdpIdhYdB1adzuxT9yDOswGXn7e0aSNreJ1r4SUSY.FivytVaOW",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678910",
+      "secretKey": "1111",
+      "balance": 9801
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:10:41.729Z",
+        "completedAt": "2026-01-19T11:11:01.977Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:15:01.788Z",
+        "completedAt": "2026-01-19T11:15:19.192Z"
+      }
+    ],
+    "createdAt": "2026-01-19T11:08:47.809Z",
+    "certificates": [
+      {
+        "id": "18ae46a3-691d-4282-8388-4b01ce1ca131",
+        "userId": "f4241003-7a43-47ce-8c66-47284f8e0657",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T11:11:01.972Z",
+        "downloadUrl": "/certificates/CERT-1768821061972-FDUO9SO2R.png"
+      },
+      {
+        "id": "c230442f-da78-4806-92ea-9f99b8fa3b22",
+        "userId": "f4241003-7a43-47ce-8c66-47284f8e0657",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T11:15:19.186Z",
+        "downloadUrl": "/certificates/CERT-1768821319186-2CBBKX58K.png"
+      }
+    ]
+  },
+  {
+    "id": "04487d8d-6b46-4c56-a9e7-2ee7b5a5fa2c",
+    "name": "pp",
+    "email": "p@gmail.com",
+    "password": "$2a$10$QbBS.gajseWwLxrTyTWCAep1MYBvWtf1TT3JKL9n9eNVLMAnap9Be",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678911",
+      "secretKey": "1111",
+      "balance": 9801
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:20:02.953Z",
+        "completedAt": "2026-01-19T11:20:18.232Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:25:30.394Z",
+        "completedAt": "2026-01-19T11:26:24.367Z"
+      }
+    ],
+    "createdAt": "2026-01-19T11:19:46.207Z",
+    "certificates": [
+      {
+        "id": "4de40793-dcdc-40d6-868c-26fb643bbc7b",
+        "userId": "04487d8d-6b46-4c56-a9e7-2ee7b5a5fa2c",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T11:20:18.225Z",
+        "downloadUrl": "/certificates/CERT-1768821618225-OFA4AYWWN.png"
+      },
+      {
+        "id": "6b147d2a-2a92-4a32-864f-0082abc8902a",
+        "userId": "04487d8d-6b46-4c56-a9e7-2ee7b5a5fa2c",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T11:26:24.361Z",
+        "downloadUrl": "/certificates/CERT-1768821984361-OXC4B9BTV.png"
+      }
+    ]
+  },
+  {
+    "id": "95386d52-85e7-4041-8e35-2de30438c213",
+    "name": "gg",
+    "email": "gg@gmail.com",
+    "password": "$2a$10$PilNlYyEGQuAZ1fHB3VrtOlqJd2x0aS8k1K6be83Fd2zn1iPTZs1e",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678912",
+      "secretKey": "1111",
+      "balance": 9801
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:29:44.082Z",
+        "completedAt": "2026-01-19T11:31:11.963Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:32:00.738Z",
+        "completedAt": "2026-01-19T11:33:18.596Z"
+      }
+    ],
+    "createdAt": "2026-01-19T11:29:32.190Z",
+    "certificates": [
+      {
+        "id": "29949165-180c-4b72-82e1-542424c01ee5",
+        "userId": "95386d52-85e7-4041-8e35-2de30438c213",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T11:31:11.955Z",
+        "downloadUrl": "/certificates/CERT-1768822271953-8JVSMZWX6.png"
+      },
+      {
+        "id": "d5d797b6-43e5-477d-a12e-f61b04f1bf3d",
+        "userId": "95386d52-85e7-4041-8e35-2de30438c213",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T11:33:18.591Z",
+        "downloadUrl": "/certificates/CERT-1768822398590-7N6J21X4N.png"
+      }
+    ]
+  },
+  {
+    "id": "39d402d2-0c12-4f10-9579-aaf1601674f7",
+    "name": "gm",
+    "email": "gm@gmail.com",
+    "password": "$2a$10$9vk2lngd.oiABpUlWsUtg.KWj7nRSGIvOGzmHP7d6ilwbU9uvKaIu",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678913",
+      "secretKey": "pass",
+      "balance": 10000
+    },
+    "enrolledCourses": [],
+    "createdAt": "2026-01-19T11:38:47.638Z"
+  },
+  {
+    "id": "6fb518c0-2761-4103-8832-c4ec680f6e8e",
+    "name": "ww",
+    "email": "ww@gmail.com",
+    "password": "$2a$10$Svktk9bnaunNYADaLmHOG.DcZ.2KtiYTSm332Qiju2BZRK74pPV5y",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678914",
+      "secretKey": "1111",
+      "balance": 9801
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:40:22.936Z",
+        "completedAt": "2026-01-19T11:40:53.967Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:47:51.259Z",
+        "completedAt": "2026-01-19T11:48:10.718Z"
+      }
+    ],
+    "createdAt": "2026-01-19T11:40:08.695Z",
+    "certificates": [
+      {
+        "id": "2503114d-d4b6-49cb-b5c5-1c51d6ed5021",
+        "userId": "6fb518c0-2761-4103-8832-c4ec680f6e8e",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T11:40:53.962Z",
+        "downloadUrl": "/certificates/CERT-1768822853962-06NGRM00V.png"
+      },
+      {
+        "id": "958d2070-e262-4a6b-bdff-3a7a1341848d",
+        "userId": "6fb518c0-2761-4103-8832-c4ec680f6e8e",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T11:48:10.711Z",
+        "downloadUrl": "/certificates/CERT-1768823290709-2JHX45VLV.png"
+      }
+    ]
+  },
+  {
+    "id": "c9bf6745-79b7-421f-ac0a-7f13b6d09264",
+    "name": "kk",
+    "email": "kk@gmail.com",
+    "password": "$2a$10$tKOkkP092Rc/PJW3NUWmLuZEw0sA5iamg4zQu0lIm29.q4ap6WN8q",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678915",
+      "secretKey": "1111",
+      "balance": 9352
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:49:54.544Z",
+        "completedAt": "2026-01-19T11:50:21.522Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T11:56:31.306Z",
+        "completedAt": "2026-01-19T11:57:03.132Z"
+      },
+      {
+        "courseId": "course_1764951675315_8gpg55nhc",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:07:27.320Z"
+      },
+      {
+        "courseId": "course_1765024702193_ih7w8madk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:13:08.280Z"
+      },
+      {
+        "courseId": "course_1765026187815_w6rgbfazk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:14:37.929Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:15:50.136Z"
+      }
+    ],
+    "createdAt": "2026-01-19T11:49:45.264Z",
+    "certificates": [
+      {
+        "id": "b8e20ebb-54eb-4537-8e8f-5ccfb7170073",
+        "userId": "c9bf6745-79b7-421f-ac0a-7f13b6d09264",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T11:50:21.518Z",
+        "downloadUrl": "/certificates/CERT-1768823421518-L1KVNGJ93.png"
+      },
+      {
+        "id": "33060912-ef19-474b-bda3-0ce433a25e21",
+        "userId": "c9bf6745-79b7-421f-ac0a-7f13b6d09264",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T11:57:03.126Z",
+        "downloadUrl": "/certificates/CERT-1768823823125-N8FKYK6OM.png"
+      }
+    ]
+  },
+  {
+    "id": "39cc2e7e-15d8-4519-8e34-db12f43c9f32",
+    "name": "mv",
+    "email": "mv@gmail.com",
+    "password": "$2a$10$ksz9KXxepdYYrv8WzWjCVO15lNd5jmJwFGgitujzrOThq7ZdPHYXe",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678915",
+      "secretKey": "1111",
+      "balance": 9352
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T12:19:37.838Z",
+        "completedAt": "2026-01-19T12:22:40.762Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:21:43.732Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:24:51.209Z"
+      },
+      {
+        "courseId": "course_1765024702193_ih7w8madk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T12:26:23.504Z"
+      },
+      {
+        "courseId": "course_1765026187815_w6rgbfazk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:17:54.844Z"
+      },
+      {
+        "courseId": "course_1764951675315_8gpg55nhc",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:31:13.012Z"
+      }
+    ],
+    "createdAt": "2026-01-19T12:19:26.111Z",
+    "certificates": [
+      {
+        "id": "aaa03c95-fee3-4753-b20f-f3d265961d7a",
+        "userId": "39cc2e7e-15d8-4519-8e34-db12f43c9f32",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T12:22:40.756Z",
+        "downloadUrl": "/certificates/CERT-1768825360755-WRMR2HVCW.png"
+      }
+    ]
+  },
+  {
+    "id": "98934d53-0f6c-43bb-92b8-9261ec4d73c7",
+    "name": "ni",
+    "email": "ni@gmail.com",
+    "password": "$2a$10$wMSNLSwPapyS/n5CeDIKse7xeY9ryAJzswMnnML35CzsOTyrY86Lm",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "ni@gmail.com",
+      "secretKey": "1111",
+      "balance": 9352
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:35:15.689Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:36:17.728Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:39:41.578Z"
+      },
+      {
+        "courseId": "course_1764951675315_8gpg55nhc",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:43:28.862Z"
+      },
+      {
+        "courseId": "course_1765024702193_ih7w8madk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:47:38.421Z"
+      },
+      {
+        "courseId": "course_1765026187815_w6rgbfazk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T13:55:57.301Z"
+      }
+    ],
+    "createdAt": "2026-01-19T13:35:01.943Z"
+  },
+  {
+    "id": "a633c0bb-5277-4b02-a865-ef0c0bac7589",
+    "name": "aq",
+    "email": "aq@gmail.com",
+    "password": "$2a$10$xtyNFkdznQEBgjsIXhj4euC6cgNIlwodZFsAXbWr1nxqI81QPPX/y",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678915",
+      "secretKey": "1111",
+      "balance": 9472
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T14:19:33.972Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T14:23:05.580Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T14:24:19.006Z"
+      },
+      {
+        "courseId": "course_1764951675315_8gpg55nhc",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T14:26:58.464Z"
+      },
+      {
+        "courseId": "course_1765024702193_ih7w8madk",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T14:30:23.096Z"
+      }
+    ],
+    "createdAt": "2026-01-19T13:57:19.925Z"
+  },
+  {
+    "id": "b29653b4-14c8-4f16-a13e-bcc244655de9",
+    "name": "gina",
+    "email": "gina@gmail.com",
+    "password": "$2a$10$.7HQI/612h.hNXOlROsP/u.uzJEhgvF0b1Em7fvpdPnEGq0481cv.",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678915",
+      "secretKey": "1111",
+      "balance": 9672
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T14:38:56.596Z",
+        "completedAt": "2026-01-19T14:39:13.746Z"
+      },
+      {
+        "courseId": "2",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-19T14:41:11.373Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-01-19T14:41:49.562Z",
+        "completedAt": "2026-01-19T14:42:16.701Z"
+      }
+    ],
+    "createdAt": "2026-01-19T14:38:39.561Z",
+    "certificates": [
+      {
+        "id": "f340df5d-2a2f-4dda-af0d-3fbbebb3d494",
+        "userId": "b29653b4-14c8-4f16-a13e-bcc244655de9",
+        "courseId": "1",
+        "courseTitle": "Web Development Bootcamp",
+        "score": 100,
+        "date": "2026-01-19T14:39:13.743Z",
+        "downloadUrl": "/certificates/CERT-1768833553742-YCBAT0Z2N.png"
+      },
+      {
+        "id": "3e597337-44c7-4665-b23c-d64ca6e302cc",
+        "userId": "b29653b4-14c8-4f16-a13e-bcc244655de9",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-01-19T14:42:16.699Z",
+        "downloadUrl": "/certificates/CERT-1768833736698-T3PCHURWJ.png"
+      }
+    ]
+  },
+  {
+    "id": "382d8c80-b8e4-49d2-8eca-b8bc6bda0307",
+    "name": "Mahbubur Rahman",
+    "email": "mahbub@gmail.com",
+    "password": "$2a$10$IGP5rlhcHwk8EwRlUEHz5.k9EQX46wDGPGtE2OP6vsiSR42EBKQx2",
+    "role": "instructor",
+    "bankDetails": {
+      "accountNumber": "12345678917",
+      "secretKey": "1111",
+      "balance": 10108
+    },
+    "enrolledCourses": [],
+    "createdAt": "2026-01-25T16:58:12.692Z"
+  },
+  {
+    "id": "0fc35338-d75a-4e95-89cb-707a5c46baba",
+    "name": "mithila",
+    "email": "mithila@gmail.com",
+    "password": "$2a$10$cXIHqlDYjAQkDjxPVOII7eUMSwSUgLoaLV/5KbBO1jip9RL.OVoIi",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678918",
+      "secretKey": "1111",
+      "balance": 9880
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "course_1769360359006_f6x5p68n4",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-01-25T17:04:50.217Z"
+      }
+    ],
+    "createdAt": "2026-01-25T17:04:26.525Z"
+  },
+  {
+    "id": "a0a681f6-2fdd-4dd8-9422-44db8eb34922",
+    "name": "jiji",
+    "email": "jiji@gmail.com",
+    "password": "$2a$10$EHLZuGAqnRmoYF2VBGi3XuEPS7kexDHRchve/3Wqnx/yub6HirYZK",
+    "role": "learner",
+    "bankDetails": {
+      "accountNumber": "12345678917",
+      "secretKey": "1234",
+      "balance": 9681
+    },
+    "enrolledCourses": [
+      {
+        "courseId": "1",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-02-20T18:39:10.100Z"
+      },
+      {
+        "courseId": "course_1769360359006_f6x5p68n4",
+        "progress": 0,
+        "completed": false,
+        "enrolledAt": "2026-02-20T18:40:26.138Z"
+      },
+      {
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "progress": 100,
+        "completed": true,
+        "enrolledAt": "2026-02-20T19:00:19.695Z",
+        "completedAt": "2026-02-20T19:06:06.100Z"
+      }
+    ],
+    "createdAt": "2026-02-20T18:38:19.553Z",
+    "certificates": [
+      {
+        "id": "98f1f095-683a-4523-aa6b-32a30972537d",
+        "userId": "a0a681f6-2fdd-4dd8-9422-44db8eb34922",
+        "courseId": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+        "courseTitle": "Machine Learning",
+        "score": 100,
+        "date": "2026-02-20T19:06:06.093Z",
+        "downloadUrl": "/certificates/CERT-1771614366089-8P113WBJI.png"
+      }
+    ]
+  }
+]

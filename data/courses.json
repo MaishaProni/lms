@@ -1,0 +1,241 @@
+[
+  {
+    "id": "1",
+    "title": "Web Development Bootcamp",
+    "description": "Learn full-stack web development from scratch",
+    "instructor": "2",
+    "price": 99,
+    "category": "Web Development",
+    "thumbnail": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    "chapters": [
+      {
+        "id": "1",
+        "title": "Introduction to HTML",
+        "content": "Learn the basics of HTML",
+        "videoUrl": "",
+        "slides": [],
+        "duration": 60,
+        "order": 1
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "1",
+        "question": "What does HTML stand for?",
+        "options": [
+          "Hyper Text Markup Language",
+          "High Tech Modern Language",
+          "Hyper Transfer Markup Language",
+          "Home Tool Markup Language"
+        ],
+        "correctAnswer": 0,
+        "points": 10
+      },
+      {
+        "id": "qz_1765793978665_ygysr6e2n",
+        "title": "bolo to ki thik",
+        "question": "bolo to ki thik",
+        "description": "",
+        "options": [
+          "a",
+          "b"
+        ],
+        "correctAnswer": 0,
+        "points": 10,
+        "createdAt": "2025-12-15T10:19:38.666Z",
+        "updatedAt": "2025-12-15T10:19:38.666Z"
+      }
+    ],
+    "totalStudents": 20,
+    "isActive": true,
+    "createdAt": "2025-12-04T17:09:37.094Z",
+    "updatedAt": "2025-12-15T10:19:38.666Z"
+  },
+  {
+    "id": "2",
+    "title": "Data Science Fundamentals",
+    "description": "Master the basics of data science and machine learning",
+    "instructor": "2",
+    "price": 129,
+    "category": "Data Science",
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+    "chapters": [],
+    "quizzes": [],
+    "totalStudents": 11,
+    "isActive": true,
+    "createdAt": "2025-12-04T17:09:37.094Z"
+  },
+  {
+    "id": "b52b3a11-cb1c-450c-9919-b8ba9585c806",
+    "title": "Machine Learning",
+    "description": "This course introduces the fundamentals of machine learning, covering data preprocessing, model training, evaluation, and real-world applications. Students learn key algorithms, build practical projects, and develop the skills needed to create intelligent systems using modern ML tools and techniques.",
+    "instructor": "affdda8b-79d2-4abb-8300-d5b1e95adc86",
+    "price": 100,
+    "category": "Machine Learning",
+    "thumbnail": "",
+    "chapters": [
+      {
+        "id": "1764869351068",
+        "title": "Intro to Machine Learning",
+        "content": "Introduction to Machine Learning\n\nMachine Learning (ML) is a field of artificial intelligence that enables computers to learn from data and improve their performance without being explicitly programmed. Instead of telling a computer exactly what to do, ML algorithms discover patterns, make decisions, and generate predictions based on examples.\n\nML is used in many areas of daily life—such as recommendation systems, spam detection, medical diagnosis, self-driving cars, and voice assistants. It works by collecting data, preprocessing it, training models, and evaluating their accuracy.\n\nMachine learning is broadly divided into three main types:\n\nSupervised Learning – learning from labeled data\n\nUnsupervised Learning – finding patterns in unlabeled data\n\nReinforcement Learning – learning through trial and reward\n\nAs a result, ML has become a powerful tool for solving real-world problems, making systems smarter, faster, and more reliable.",
+        "videoUrl": "",
+        "slides": [],
+        "duration": 5,
+        "order": 1,
+        "createdAt": "2025-12-04T17:29:11.068Z"
+      },
+      {
+        "id": "1764945207033",
+        "title": " Data Handling",
+        "videoUrl": "https://www.bing.com/videos/riverview/relatedvideo?q=docs+slide+on+machine+learning&mid=9B479FA2425D8C16E1AC9B479FA2425D8C16E1AC&FORM=VIRE",
+        "slides": [],
+        "duration": 5,
+        "order": 2,
+        "createdAt": "2025-12-05T14:33:27.034Z"
+      },
+      {
+        "id": "1764946553333",
+        "title": "Intro to Machine Learning",
+        "content": "Introduction to Machine Learning\n\nMachine Learning (ML) is a field of artificial intelligence that enables computers to learn from data and improve their performance without being explicitly programmed. Instead of telling a computer exactly what to do, ML algorithms discover patterns, make decisions, and generate predictions based on examples.\n\nML is used in many areas of daily life—such as recommendation systems, spam detection, medical diagnosis, self-driving cars, and voice assistants. It works by collecting data, preprocessing it, training models, and evaluating their accuracy.\n\nMachine learning is broadly divided into three main types:\n\nSupervised Learning – learning from labeled data\n\nUnsupervised Learning – finding patterns in unlabeled data\n\nReinforcement Learning – learning through trial and reward\n\nAs a result, ML has become a powerful tool for solving real-world problems, making systems smarter, faster, and more reliable.",
+        "videoUrl": "",
+        "slides": [],
+        "duration": 5,
+        "order": 3,
+        "createdAt": "2025-12-05T14:55:53.335Z",
+        "updatedAt": "2025-12-05T15:50:39.806Z",
+        "description": "33333"
+      },
+      {
+        "id": "1764946569130",
+        "title": " Data Handling",
+        "videoUrl": "https://www.bing.com/videos/riverview/relatedvideo?q=docs+slide+on+machine+learning&mid=9B479FA2425D8C16E1AC9B479FA2425D8C16E1AC&FORM=VIRE",
+        "slides": [],
+        "duration": 5,
+        "order": 4,
+        "createdAt": "2025-12-05T14:56:09.130Z"
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "1764869506684",
+        "question": "Learning from labeled data is called?",
+        "options": [
+          "Supervised",
+          "Unsupervised",
+          "Deep Learning",
+          "AI"
+        ],
+        "correctAnswer": 0,
+        "points": 10,
+        "title": "Learning from labeled data is called?",
+        "description": "22"
+      }
+    ],
+    "totalStudents": 17,
+    "isActive": true,
+    "createdAt": "2025-12-04T17:27:20.188Z"
+  },
+  {
+    "id": "course_1764951675315_8gpg55nhc",
+    "title": "AI",
+    "description": "ds",
+    "instructor": "affdda8b-79d2-4abb-8300-d5b1e95adc86",
+    "category": "business",
+    "price": 50,
+    "thumbnail": "",
+    "chapters": [],
+    "quizzes": [],
+    "objectives": [],
+    "totalStudents": 4,
+    "isActive": true,
+    "createdAt": "2025-12-05T16:21:15.317Z",
+    "updatedAt": "2025-12-05T16:21:15.318Z"
+  },
+  {
+    "id": "course_1765024702193_ih7w8madk",
+    "title": "Database",
+    "description": "ad",
+    "instructor": "affdda8b-79d2-4abb-8300-d5b1e95adc86",
+    "category": "data-science",
+    "price": 150,
+    "thumbnail": "",
+    "chapters": [],
+    "quizzes": [],
+    "objectives": [],
+    "totalStudents": 5,
+    "isActive": true,
+    "createdAt": "2025-12-06T12:38:22.195Z",
+    "updatedAt": "2025-12-06T12:38:22.196Z"
+  },
+  {
+    "id": "course_1765026187815_w6rgbfazk",
+    "title": "Software Designing",
+    "description": "software",
+    "instructor": "affdda8b-79d2-4abb-8300-d5b1e95adc86",
+    "category": "web-development",
+    "price": 120,
+    "thumbnail": "",
+    "chapters": [],
+    "quizzes": [],
+    "objectives": [],
+    "totalStudents": 3,
+    "isActive": true,
+    "createdAt": "2025-12-06T13:03:07.815Z",
+    "updatedAt": "2025-12-06T13:03:07.815Z"
+  },
+  {
+    "id": "course_1769360359006_f6x5p68n4",
+    "title": "Deep Learning Specialization",
+    "description": "deep learning",
+    "instructor": "382d8c80-b8e4-49d2-8eca-b8bc6bda0307",
+    "category": "data-science",
+    "price": 120,
+    "thumbnail": "",
+    "chapters": [
+      {
+        "id": "ch_1769360575191_00uy1qlpd",
+        "title": "Neural networks",
+        "content": "https://www.youtube.com/watch?v=CS4cs9xVecg&list=PLkDaE6sCZn6Ec-XTbcX1uRg2_u4xOEky0",
+        "description": "In this chapter, learners are introduced to the fundamental concepts behind neural networks, the building blocks of modern deep learning systems. The chapter begins by explaining how neural networks are inspired by the human brain and how they learn patterns from data.\n\nLearners will explore the structure of a neural network, including neurons, layers (input, hidden, output), weights, bias, and activation functions. Through simple examples and visual explanations, this chapter builds intuition on how data flows through a network and how predictions are made.\n\nBy the end of this chapter, learners will have a strong conceptual foundation that prepares them for more advanced topics such as training neural networks, backpropagation, and deep architectures.",
+        "videoUrl": "https://www.youtube.com/watch?v=CS4cs9xVecg&list=PLkDaE6sCZn6Ec-XTbcX1uRg2_u4xOEky0",
+        "slides": [],
+        "duration": 10,
+        "order": 1,
+        "createdAt": "2026-01-25T17:02:55.191Z",
+        "updatedAt": "2026-01-25T17:02:55.191Z"
+      },
+      {
+        "id": "ch_1769362751557_8vizx41gh",
+        "title": "perceptons",
+        "content": "https://docs.google.com/presentation/d/18-njevjYhySNDl76TYJNikxAqTSp2qIecp_GXEpd_8E/edit?slide=id.p1#slide=id.p1",
+        "description": "perceptons",
+        "videoUrl": "",
+        "slides": [
+          "https://docs.google.com/presentation/d/18-njevjYhySNDl76TYJNikxAqTSp2qIecp_GXEpd_8E/edit?slide=id.p1#slide=id.p1"
+        ],
+        "duration": 20,
+        "order": 2,
+        "createdAt": "2026-01-25T17:39:11.558Z",
+        "updatedAt": "2026-01-25T17:39:11.560Z"
+      },
+      {
+        "id": "ch_1769363861040_sud03eck6",
+        "title": "more about perceptions",
+        "content": "more about perceptions",
+        "description": "sf",
+        "videoUrl": "",
+        "slides": [],
+        "duration": 3,
+        "order": 3,
+        "createdAt": "2026-01-25T17:57:41.041Z",
+        "updatedAt": "2026-01-25T17:57:41.041Z"
+      }
+    ],
+    "quizzes": [],
+    "objectives": [],
+    "totalStudents": 2,
+    "isActive": true,
+    "createdAt": "2026-01-25T16:59:19.006Z",
+    "updatedAt": "2026-01-25T17:57:41.041Z"
+  }
+]
